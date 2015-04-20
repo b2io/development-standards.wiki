@@ -66,3 +66,50 @@ $ git push origin 123-my-feature-branch-name-snake-case -f
 Merge feature branch into master either from Github, and then delete the feature branch from Github.
 
 ## Commit Message Convention
+We follow the [AngularJS Git Commit Message Conventions](https://docs.google.com/document/u/0/d/1QrDFcIiPjSLDn3EL15IJygNPiHORgU1_OOAqWjiDU5Y/mobilebasic) (with some modifications) to allow for better historical information and the generation of a `CHANGELOG.md` by script. 
+
+### Commit Message Format
+
+```
+<type>(<scope>): <subject>
+<body>
+<closes>
+<breaking>
+```
+
+### Examples
+
+```
+feat(nav-header): Remove project navigation item
+
+Closes #123, #456
+Breaks navigation to project page
+```
+
+`chore(db): Add audit fields`
+
+`WIP: Correct typos`
+  
+### Types
+ * feat - feature
+ * fix - bug fix
+ * chore - maintenance
+ * docs - documentation
+ * style - Formatting, missing semi colon, etc
+ * refactor - Change in code that doesn't affect behavior
+ * WIP - (ignored by script) Work in progress. 
+
+### Scope
+Optional single word (or hyphenated words) to identify the place of the change.
+
+### Subject
+Required succinct description of the change.
+
+### Closes
+Optional section to identify the issues that the commit closes. Identified with keyword `Closes` followed by a comma 
+separated list of issue numbers prefixed with a hashtag "#".
+
+### Breaking
+Optional section to describe the features that the commit breaks. Identified with the keyword `Breaks`.
+
+
