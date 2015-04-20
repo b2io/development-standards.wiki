@@ -38,7 +38,13 @@ The [`.gitconfig`](https://github.com/b2io/development-standards/blob/master/sou
 
 ## Files to Ignore
 
-Common ignore files, such as IDE files, can be configured via a [`.gitignore`](https://github.com/b2io/development-standards/blob/master/source-control/.gitignore) file identified in the `.gitconfig` `[core]` sections `excludesfile = ~/.gitignore`. This is the preferred method of ignore non-project-specific files so that there is not a need to request a change to another repository's `.gitignore` file. 
+Common ignore files, such as IDE files, can be configured via a [`.gitignore`](https://github.com/b2io/development-standards/blob/master/source-control/.gitignore) file identified in the `.gitconfig` 
+```
+[core]
+excludesfile = ~/.gitignore
+``` 
+
+This is the preferred method of ignore non-project-specific files so that there is not a need to request a change to another repository's `.gitignore` file. 
 
 The root directory of each repository should contain a `.gitignore` file that identifies the files that should be ignored for the project. These tend to vary based on project, but examples of common `.gitignore` files can be found: https://github.com/github/gitignore
 
