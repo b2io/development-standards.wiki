@@ -6,8 +6,9 @@ Source code is stored on [Github](https://github.com/b2io/) using the [Git](http
        1. [Mergetools](#Mergetools)
        1. [Aliases](#Aliases)
   1. [File to Ignore](#files-to-ignore)
-  1. [Commit Hooks](#commit-hooks)
   1. [Workflow](#workflow)
+  1. [Commit Message Convention](#commit-message-convention)
+
 
 ## Config
 The [`.gitconfig`](https://github.com/b2io/development-standards/blob/master/source-control/.gitconfig) serves as a global configuration for git across a single machine. It includes configurations for the git user, command line aliases, and mergetool(s).
@@ -48,7 +49,11 @@ This is the preferred method of ignore non-project-specific files so that there 
 
 The root directory of each repository should contain a `.gitignore` file that identifies the files that should be ignored for the project. These tend to vary based on project, but examples of common `.gitignore` files can be found: https://github.com/github/gitignore
 
-## Commit Hooks
 ## Workflow
+A new branch should be created for each issue. The feature branch should be pull requested back into the `master` branch, after peer approval the requester should rebase the feature branch with the latest `master` and then merge the feature branch into `master`.
 
+1. Get latest from master: `$ git puff origin`
+1. Create feature branch: `$ git cob 123-my-feature-branch-name-snake-case`
+1. Push the feature branch to the remote prior to leaving for the day or pull request: `$ git push origin 123-my-feature-branch-name-snake-case -u`
 
+## Commit Message Convention
