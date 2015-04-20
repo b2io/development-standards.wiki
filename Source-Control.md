@@ -55,5 +55,17 @@ A new branch should be created for each issue. The feature branch should be pull
 1. Get latest from master: `$ git puff origin`
 1. Create feature branch: `$ git cob 123-my-feature-branch-name-snake-case`
 1. Push the feature branch to the remote prior to leaving for the day or pull request: `$ git push origin 123-my-feature-branch-name-snake-case -u`
+1. After PR approval rebase with master:
+
+```
+$ git puff origin master
+$ git co 123-my-feature-branch-name-snake-case
+$ git puff origin 123-my-feature-branch-name-snake-case
+$ git rebase -i master
+$ git push origin 123-my-feature-branch-name-snake-case -f
+```
+
+1. Merge feature branch into master either from Github
+1. Delete feature branch from Github
 
 ## Commit Message Convention
