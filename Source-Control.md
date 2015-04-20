@@ -2,6 +2,9 @@ Source code is stored on [Github](https://github.com/b2io/) using the [Git](http
 
 ## Table of Contents
   1. [Config](#config)
+       1. [Clients](#clients)
+       1. [Mergetools](#Mergetools)
+       1. [Aliases](#Aliases)
   1. [File to Ignore](#files-to-ignore)
   1. [Commit Hooks](#commit-hooks)
   1. [Workflow](#workflow)
@@ -9,7 +12,7 @@ Source code is stored on [Github](https://github.com/b2io/) using the [Git](http
 ## Config
 The [`.gitconfig`](https://github.com/b2io/development-standards/blob/master/source-control/.gitconfig) serves as a global configuration for git across a single machine. It includes configurations for the git user, command line aliases, and mergetool(s).
 
-### Git Clients
+### Clients
  * Command line - The majority of the team uses command line exclusively.
  * [SourceTree](http://www.sourcetreeapp.com/)
 
