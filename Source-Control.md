@@ -38,7 +38,6 @@ The [`.gitconfig`](https://github.com/b2io/development-standards/blob/master/sou
  * `puff = pull --ff --ff-only` - To be used instead of `pull` to avoid the creation of a merge branch on `pull`.
 
 ## Files to Ignore
-
 Common ignore files, such as IDE files, can be configured via a [`.gitignore`](https://github.com/b2io/development-standards/blob/master/source-control/.gitignore) file identified in the `.gitconfig` 
 ```
 [core]
